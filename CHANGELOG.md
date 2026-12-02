@@ -6,9 +6,11 @@ All notable changes to this card are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-02
+
 ### Added
 
-- Hungarian translation
+- Hungarian translation by @P3rz1o in [#5](https://github.com/owen282000/life-dashboard-year-card/pull/5)
 
 ## [0.1.0] - 2026-11-20
 
@@ -24,5 +26,6 @@ All notable changes to this card are documented here. The format follows
 - Visual editor in the card picker, built on Home Assistant's own form
 - English, Arabic, Chinese, Dutch, French, German, Hindi, Italian, Japanese, Portuguese and Spanish, following the Home Assistant profile
 
-[Unreleased]: https://github.com/owen282000/life-dashboard-year-card/compare/0.1.0...HEAD
+[Unreleased]: https://github.com/owen282000/life-dashboard-year-card/compare/0.2.0...HEAD
+[0.2.0]: https://github.com/owen282000/life-dashboard-year-card/compare/0.1.0...0.2.0
 [0.1.0]: https://github.com/owen282000/life-dashboard-year-card/releases/tag/0.1.0
