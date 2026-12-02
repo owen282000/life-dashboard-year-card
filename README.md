@@ -56,7 +56,7 @@ The card also works without Life Dashboard, with [any sensor](https://github.com
 - **The figures above it.** The daily average, the days that reached your highest threshold, and the best day with its date.
 - **This year, and the ones before.** The calendar year or the last twelve months, with buttons to page back a year at a time.
 - **Every day on demand.** Hover or tap a square for its date and value. On a keyboard, focus the grid and use the arrow keys, Home and End. Screen readers get the months as a table.
-- **Your locale and theme.** English, Arabic, Chinese, Dutch, French, German, Hindi, Italian, Japanese, Portuguese and Spanish, the week starting where your profile says, and your theme's colors in light and dark.
+- **Your locale and theme.** English, Arabic, Chinese, Dutch, French, German, Hindi, Hungarian, Italian, Japanese, Portuguese and Spanish, the week starting where your profile says, and your theme's colors in light and dark.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/owen282000/life-dashboard-year-card/main/docs/screenshot-light.png" alt="The Year card with the steps of the last twelve months: the daily average, the days at 10,000 or more, the best day, and a tooltip on one square" width="900">
