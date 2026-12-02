@@ -49,7 +49,7 @@ test("the version matches package.json and the changelog knows it or is unreleas
 
 test("every language has every text, with its placeholders", () => {
   assert.deepEqual(missingStrings(), []);
-  for (const language of ["en", "nl", "de", "es", "fr", "it", "pt", "ja", "zh", "hi", "ar"]) {
+  for (const language of ["en", "nl", "de", "es", "fr", "it", "pt", "ja", "zh", "hi", "ar", "hu"]) {
     assert.match(translate(language, "daysAt", { value: "10,000" }), /10,000/);
     assert.match(translate(language, "startsOn", { date: "6 Oct" }), /6 Oct/);
     assert.match(translate(language, "missingBody", { entity: "sensor.x" }), /sensor\.x/);
@@ -335,6 +335,7 @@ test("rangeLabel names the year or the twelve months, without a dash", () => {
   assert.equal(rangeLabel(yearRange("calendar", 0, NOON, "UTC"), "en"), "2026");
   assert.equal(rangeLabel(yearRange("rolling", 0, NOON, "UTC"), "en"), "Nov 2025 to Nov 2026");
   assert.equal(rangeLabel(yearRange("rolling", 0, NOON, "UTC"), "nl"), "nov 2025 tot nov 2026");
+  assert.equal(rangeLabel(yearRange("rolling", 0, NOON, "UTC"), "hu"), "2025. nov. és 2026. nov. között");
 });
 
 test("stubMetrics starts from Life Dashboard's sensors, else from a step sensor", () => {
